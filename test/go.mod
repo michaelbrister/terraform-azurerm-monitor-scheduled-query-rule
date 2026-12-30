@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-monitor-scheduled-query-rule/test
+module github.com/michaelbrister/terraform-azurerm-monitor-scheduled-query-rule/test
 
 go 1.26.0
 

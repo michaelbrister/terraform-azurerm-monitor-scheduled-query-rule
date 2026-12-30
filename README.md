@@ -8,7 +8,7 @@ Replace the sample IDs with outputs from the resources in your stack.
 
 ```hcl
 module "scheduled_query_rule" {
-  source              = "../../tf-module-azurerm-monitor-scheduled-query-rule"
+  source              = "../../terraform-azurerm-monitor-scheduled-query-rule"
   workload            = "orders"
   environment         = "dev"
   rule_name           = "sample"
